@@ -90,10 +90,10 @@ pip install numpy "gymnasium[toy-text]"
 Run the Python script:
 
 ```bash
-python main.py
+python QL_TK.py
 ```
 
-If your Python file has a different name, replace `main.py` with its actual filename.
+If your Python file has a different name, replace `QL_TK.py` with its actual filename.
 
 ## Learning Objectives
 
